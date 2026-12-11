@@ -1,0 +1,8 @@
+{
+  "name": "Vitale Clínica Integrada",
+  "description": "Sistema completo de gestão odontológica integrada com agenda, pacientes, dentistas, procedimentos, atendimentos, financeiro, comissões, relatórios e central WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
